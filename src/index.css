@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-coral-50: #fff5f2;
+  --color-coral-100: #ffede6;
+  --color-coral-200: #ffd6c7;
+  --color-coral-300: #ffb399;
+  --color-coral-400: #ff8561;
+  --color-coral-500: #ff7f50;
+  --color-coral-600: #e65c2e;
+  --color-coral-700: #bf431d;
+}
