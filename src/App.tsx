@@ -76,7 +76,7 @@ export default function App() {
       particleCount: 150,
       spread: 70,
       origin: { y: 0.8 },
-      colors: ['#ff7f50', '#6366f1', '#ffd700', '#98fb98']
+      colors: ['#38bdf8', '#818cf8', '#7dd3fc', '#e0e7ff']
     });
   };
 
@@ -175,15 +175,15 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#fdf8f8] text-slate-800 font-sans p-4 md:p-8">
+    <div className="min-h-screen bg-sky-50 text-slate-800 font-sans p-4 md:p-8">
       <div className="max-w-4xl mx-auto space-y-8">
         
         {/* Header */}
-        <header className="text-center space-y-2 py-8 border-b-2 border-coral-200">
+        <header className="text-center space-y-2 py-8 border-b-2 border-sky-200">
           <motion.h1 
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-3xl md:text-5xl font-bold text-coral-500 tracking-tight"
+            className="text-3xl md:text-5xl font-bold text-sky-500 tracking-tight"
           >
             ✍️ 오늘의 블로그 포스팅 "각" 분석기
           </motion.h1>
@@ -195,7 +195,7 @@ export default function App() {
           {/* Left Column: Inputs */}
           <div className="lg:col-span-5 space-y-6">
             <section className="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 space-y-6">
-              <h2 className="text-xl font-bold flex items-center gap-2 text-coral-500">
+              <h2 className="text-xl font-bold flex items-center gap-2 text-sky-500">
                 <Sparkles className="w-5 h-5" /> 오늘의 소스
               </h2>
               
@@ -203,7 +203,7 @@ export default function App() {
                 <div className="space-y-2">
                   <label className="text-sm font-semibold text-slate-600">오늘 있었던 핵심 사건</label>
                   <textarea 
-                    className="w-full p-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-coral-300 focus:border-transparent outline-none transition-all min-h-[100px]"
+                    className="w-full p-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-sky-300 focus:border-transparent outline-none transition-all min-h-[100px]"
                     placeholder="어떤 일이 있었나요? (예: 성수동 팝업스토어 방문, 킹받는 출근길...)"
                     value={event}
                     onChange={(e) => setEvent(e.target.value)}
@@ -217,7 +217,7 @@ export default function App() {
                     </label>
                     <input 
                       type="number"
-                      className="w-full p-3 rounded-xl border border-slate-200 outline-none focus:ring-2 focus:ring-coral-300"
+                      className="w-full p-3 rounded-xl border border-slate-200 outline-none focus:ring-2 focus:ring-sky-300"
                       value={photoCount}
                       onChange={(e) => setPhotoCount(parseInt(e.target.value) || 0)}
                     />
@@ -227,7 +227,7 @@ export default function App() {
                       <Smile className="w-4 h-4" /> 현재 기분
                     </label>
                     <select 
-                      className="w-full p-3 rounded-xl border border-slate-200 outline-none focus:ring-2 focus:ring-coral-300"
+                      className="w-full p-3 rounded-xl border border-slate-200 outline-none focus:ring-2 focus:ring-sky-300"
                       value={mood}
                       onChange={(e) => setMood(e.target.value as Mood)}
                     >
@@ -246,7 +246,7 @@ export default function App() {
                       <Users className="w-4 h-4" /> 타겟 독자
                     </label>
                     <select 
-                      className="w-full p-3 rounded-xl border border-slate-200 outline-none focus:ring-2 focus:ring-coral-300"
+                      className="w-full p-3 rounded-xl border border-slate-200 outline-none focus:ring-2 focus:ring-sky-300"
                       value={target}
                       onChange={(e) => setTarget(e.target.value as Target)}
                     >
@@ -257,10 +257,10 @@ export default function App() {
                   </div>
                   <div className="space-y-2">
                     <label className="text-sm font-semibold text-slate-600 flex items-center gap-1">
-                      <Sparkles className="w-4 h-4 text-indigo-400" /> 글 스타일
+                      <Sparkles className="w-4 h-4 text-blue-400" /> 글 스타일
                     </label>
                     <select 
-                      className="w-full p-3 rounded-xl border border-slate-200 outline-none focus:ring-2 focus:ring-coral-300"
+                      className="w-full p-3 rounded-xl border border-slate-200 outline-none focus:ring-2 focus:ring-sky-300"
                       value={writingStyle}
                       onChange={(e) => setWritingStyle(e.target.value as WritingStyle)}
                     >
@@ -276,7 +276,7 @@ export default function App() {
                 <button 
                   onClick={generateAIContent}
                   disabled={!event || isAnalyzing}
-                  className="w-full py-4 bg-coral-500 hover:bg-coral-600 text-white font-bold rounded-2xl shadow-lg shadow-coral-200 transition-all flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="w-full py-4 bg-sky-500 hover:bg-sky-600 text-white font-bold rounded-2xl shadow-lg shadow-sky-200 transition-all flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {isAnalyzing ? (
                     <motion.div 
@@ -292,8 +292,8 @@ export default function App() {
             </section>
 
             {/* Guide Section */}
-            <section className="bg-coral-50 p-6 rounded-3xl border-2 border-dashed border-coral-200">
-              <h3 className="font-bold text-coral-600 flex items-center gap-2 mb-2">
+            <section className="bg-sky-50 p-6 rounded-3xl border-2 border-dashed border-sky-200">
+              <h3 className="font-bold text-sky-600 flex items-center gap-2 mb-2">
                 <Info className="w-5 h-5" /> 정은님의 포스팅 가이드
               </h3>
               <p className="text-slate-700 leading-relaxed font-medium">
@@ -312,7 +312,7 @@ export default function App() {
                 <div className="space-y-4">
                   <ScoreBar label="화제성 지수 (Hype)" value={analysis.hypeScore} color="bg-amber-400" icon={<Zap className="w-4 h-4 text-amber-500" />} />
                   <ScoreBar label="예상 노동 강도" value={analysis.laborIntensity} color="bg-rose-400" icon={<Hammer className="w-4 h-4 text-rose-500" />} />
-                  <ScoreBar label="이웃 소통 지수" value={analysis.commIndex} color="bg-indigo-400" icon={<MessageCircle className="w-4 h-4 text-indigo-500" />} />
+                  <ScoreBar label="이웃 소통 지수" value={analysis.commIndex} color="bg-blue-400" icon={<MessageCircle className="w-4 h-4 text-blue-500" />} />
                 </div>
               </section>
 
@@ -326,8 +326,8 @@ export default function App() {
                       <Radar
                         name="Score"
                         dataKey="A"
-                        stroke="#ff7f50"
-                        fill="#ff7f50"
+                        stroke="#38bdf8"
+                        fill="#38bdf8"
                         fillOpacity={0.4}
                       />
                     </RadarChart>
@@ -342,7 +342,7 @@ export default function App() {
                 <span className="text-xs font-bold text-slate-400 uppercase tracking-widest">조회수 기상도</span>
                 {analysis.weather === 'sunny' && <Sun className="w-12 h-12 text-amber-400" />}
                 {analysis.weather === 'cloudy' && <Cloud className="w-12 h-12 text-slate-400" />}
-                {analysis.weather === 'rainy' && <CloudRain className="w-12 h-12 text-indigo-400" />}
+                {analysis.weather === 'rainy' && <CloudRain className="w-12 h-12 text-blue-400" />}
                 <p className="font-bold text-slate-700">{WEATHER_TEXT[analysis.weather]}</p>
               </div>
               <div className="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 flex flex-col items-center text-center space-y-3">
@@ -364,7 +364,7 @@ export default function App() {
                   className="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 space-y-6"
                 >
                   <div className="flex justify-between items-center">
-                    <h2 className="text-xl font-bold flex items-center gap-2 text-indigo-500">
+                    <h2 className="text-xl font-bold flex items-center gap-2 text-blue-500">
                       <Sparkles className="w-5 h-5" /> AI 제목 작명소
                     </h2>
                   </div>
@@ -376,12 +376,12 @@ export default function App() {
 
                   <div className="pt-6 border-t border-slate-100 space-y-4">
                     <div className="flex justify-between items-center">
-                      <h2 className="text-xl font-bold flex items-center gap-2 text-indigo-500">
+                      <h2 className="text-xl font-bold flex items-center gap-2 text-blue-500">
                         <Send className="w-5 h-5" /> AI 초안 작성기
                       </h2>
                       <button 
                         onClick={() => copyToClipboard(aiResult.blogContent)}
-                        className="text-xs font-bold px-3 py-1.5 bg-indigo-50 text-indigo-600 rounded-lg hover:bg-indigo-100 transition-colors flex items-center gap-1"
+                        className="text-xs font-bold px-3 py-1.5 bg-blue-50 text-blue-600 rounded-lg hover:bg-blue-100 transition-colors flex items-center gap-1"
                       >
                         {copySuccess ? "복사 완료!" : "본문 복사하기"}
                       </button>
@@ -424,7 +424,7 @@ export default function App() {
                     initial={{ opacity: 0, scale: 0.9, y: 20 }}
                     animate={{ opacity: 1, scale: 1, y: 0 }}
                     exit={{ opacity: 0, scale: 0.9 }}
-                    className="p-6 bg-white rounded-3xl text-center border-2 border-indigo-100 shadow-lg shadow-indigo-50 space-y-4"
+                    className="p-6 bg-white rounded-3xl text-center border-2 border-blue-100 shadow-lg shadow-blue-50 space-y-4"
                   >
                     <div className="text-2xl">🚀</div>
                     <p className="text-slate-700 font-bold text-lg leading-relaxed">
@@ -448,8 +448,8 @@ export default function App() {
       
       {/* Background Accents */}
       <div className="fixed top-0 left-0 w-full h-full pointer-events-none -z-10 overflow-hidden">
-        <div className="absolute top-[-10%] right-[-5%] w-[40%] h-[40%] bg-coral-100/30 rounded-full blur-3xl" />
-        <div className="absolute bottom-[-10%] left-[-5%] w-[40%] h-[40%] bg-indigo-100/30 rounded-full blur-3xl" />
+        <div className="absolute top-[-10%] right-[-5%] w-[40%] h-[40%] bg-sky-200/30 rounded-full blur-3xl" />
+        <div className="absolute bottom-[-10%] left-[-5%] w-[40%] h-[40%] bg-blue-200/30 rounded-full blur-3xl" />
       </div>
     </div>
   );
@@ -480,12 +480,12 @@ function ScoreBar({ label, value, color, icon }: { label: string; value: number;
 
 function TitleCard({ type, title, icon }: { type: string; title: string; icon: string }) {
   return (
-    <div className="p-4 rounded-2xl border border-slate-100 bg-slate-50/50 hover:border-indigo-200 transition-colors group cursor-pointer">
+    <div className="p-4 rounded-2xl border border-slate-100 bg-slate-50/50 hover:border-blue-200 transition-colors group cursor-pointer">
       <div className="flex items-center gap-2 mb-1">
         <span className="text-lg">{icon}</span>
-        <span className="text-xs font-bold text-indigo-400 uppercase tracking-wider">{type}</span>
+        <span className="text-xs font-bold text-blue-400 uppercase tracking-wider">{type}</span>
       </div>
-      <p className="text-slate-800 font-bold group-hover:text-indigo-600 transition-colors">{title}</p>
+      <p className="text-slate-800 font-bold group-hover:text-blue-600 transition-colors">{title}</p>
     </div>
   );
 }
